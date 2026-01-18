@@ -1,0 +1,6 @@
+Repository name: apk-builder-bot
+Description: Build APK from JavaScript via Telegram Bot
+Public/Private: Public
+Initialize with README: ✅ CHECK
+Add .gitignore: Python (opsional)
+License: MIT License
